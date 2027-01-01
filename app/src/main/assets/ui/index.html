@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src https: data:; style-src 'self' file:; script-src 'self' file:">
+<title>SastaCart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <form id="form" role="search">
+    <input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search milk, atta, Maggi…" aria-label="Search for a product">
+    <button class="go" type="submit">Compare</button>
+  </form>
+  <div id="stores" class="stores" aria-label="Stores"></div>
+</header>
+<main>
+  <section id="view-search">
+    <div id="notice"></div>
+    <div id="bar" class="bar" hidden>
+      <span id="count" role="status"></span>
+      <select id="sort" aria-label="Sort results">
+        <option value="match">Best match</option>
+        <option value="price">Lowest price</option>
+        <option value="unit">Lowest price per 100 g/ml</option>
+        <option value="saving">Biggest saving</option>
+      </select>
+    </div>
+    <div id="results"></div>
+  </section>
+  <section id="view-basket" hidden></section>
+</main>
+<nav>
+  <button id="tab-search" aria-current="page">Search</button>
+  <button id="tab-basket">Basket <span id="badge" hidden></span></button>
+</nav>
+<script src="match.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
